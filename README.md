@@ -77,7 +77,7 @@ Everything profiled for Open WebUI is published on APIs.io rather than in this r
 - [Open WebUI API](https://apis.io/apis/open-webui/platform/) — REST API exposed by a self-hosted Open WebUI instance. Endpoints cover chat completions (proxying upstream backends like Ollama or OpenAI-compatible…
 - [Open WebUI Anthropic API](https://apis.io/apis/open-webui/open-webui-anthropic-api/) — The Anthropic API from Open WebUI — 1 operation(s) for anthropic.
 - [Open WebUI Ollama API](https://apis.io/apis/open-webui/open-webui-ollama-api/) — The Ollama API from Open WebUI — 3 operation(s) for ollama.
-- [Open WebUI Chat Completions API](https://apis.io/apis/open-webui/open-webui-chat-completions-api/) — The Chat Completions API from Open WebUI — 1 operation(s) for chat completions.
+- [Open WebUI Chat Completions API](https://apis.io/apis/open-webui/open-webui-chat-completions-api/) — The Chat Completions API from Open WebUI, for chat completions.
 
 ### Published properties
 
@@ -87,7 +87,20 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Open Webui Agentic Access](https://apis.io/agentic-access/open-webui/open-webui-agentic-access/)
+- [Open WebUI Agentic Access](https://apis.io/agentic-access/open-webui/open-webui-agentic-access/)
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [ChatCompletionRequest](https://apis.io/schemas/open-webui/open-webui-chat-completion-request/)
+- [Message](https://apis.io/schemas/open-webui/open-webui-message/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Open Webui Context](https://apis.io/jsonld/open-webui/open-webui-context/)
 
 #### Collections (4)
 
@@ -98,52 +111,65 @@ Postman and Open Collection request collections.
 - [Open WebUI Anthropic Chat API](https://apis.io/collections/open-webui/open-open-webui-chat-api/)
 - [Open WebUI Anthropic Ollama API](https://apis.io/collections/open-webui/open-open-webui-ollama-api/)
 
-#### Security (2)
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Open WebUI API Rules](https://apis.io/rules/open-webui/open-webui-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Open Webui Authentication](https://apis.io/security/open-webui/open-webui-authentication/)
-- [Open Webui Domain Security](https://apis.io/security/open-webui/open-webui-domain-security/)
+- [Open WebUI Authentication](https://apis.io/security/open-webui/open-webui-authentication/)
+- [Open WebUI Domain Security](https://apis.io/security/open-webui/open-webui-domain-security/)
+- [Open WebUI Vulnerability Disclosure](https://apis.io/security/open-webui/open-webui-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Open Webui Plans Pricing](https://apis.io/plans/open-webui/open-webui-plans-pricing/)
+- [Open WebUI Plans Pricing](https://apis.io/plans/open-webui/open-webui-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Open Webui Rate Limits](https://apis.io/rate-limits/open-webui/open-webui-rate-limits/)
+- [Open WebUI Rate Limits](https://apis.io/rate-limits/open-webui/open-webui-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Open Webui Finops](https://apis.io/finops/open-webui/open-webui-finops/)
+- [Open WebUI Finops](https://apis.io/finops/open-webui/open-webui-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://openwebui.com/)
+- [Getting started](https://docs.openwebui.com/features/open-terminal/setup/connecting)
+- [API reference](https://docs.openwebui.com/reference)
+- [Support](https://openwebui.com/o/help)
+- [Changelog](https://github.com/open-webui/open-webui/releases)
 - [Blog](https://openwebui.com/blog)
+- [Security](https://github.com/open-webui/open-webui/security)
+- [GitHub](https://github.com/accelerator)
 
 ## API Evangelist rating
 
-**Kin Score 25.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 42.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Discoverability | 64.3 |
+| Contract quality | 48.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -166,8 +192,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/open-webui/](https://apis.io/providers/open-webui/).
 
